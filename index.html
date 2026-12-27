@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JavaScript Mini Projects</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --accent: #f7df1e;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 3rem 1.25rem;
+    }
+    .wrap { max-width: 900px; margin: 0 auto; }
+    h1 { font-size: 2.2rem; margin-bottom: .25rem; }
+    h1 span { color: var(--accent); }
+    p.sub { color: var(--muted); margin-bottom: 2rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+    a.project {
+      display: block;
+      background: var(--card);
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 1.25rem;
+      text-decoration: none;
+      color: inherit;
+      transition: transform .15s ease, border-color .15s ease;
+    }
+    a.project:hover { transform: translateY(-3px); border-color: var(--accent); }
+    .num { font-size: .8rem; color: var(--accent); font-weight: 700; letter-spacing: .05em; }
+    .name { font-size: 1.15rem; font-weight: 600; margin: .35rem 0; }
+    .desc { font-size: .9rem; color: var(--muted); }
+    footer { margin-top: 2.5rem; color: var(--muted); font-size: .85rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>JavaScript <span>Mini Projects</span></h1>
+    <p class="sub">A collection of vanilla JS projects — no frameworks, no build tools. Pick one to open it.</p>
+
+    <div class="grid">
+      <a class="project" href="01-counter/index.html">
+        <div class="num">01</div><div class="name">Counter</div>
+        <div class="desc">DOM, events &amp; basic state</div>
+      </a>
+      <a class="project" href="02-tip-calculator/index.html">
+        <div class="num">02</div><div class="name">Tip Calculator</div>
+        <div class="desc">Forms &amp; validation</div>
+      </a>
+      <a class="project" href="03-todo-list/index.html">
+        <div class="num">03</div><div class="name">Todo List</div>
+        <div class="desc">localStorage &amp; CRUD</div>
+      </a>
+      <a class="project" href="04-modal-window/index.html">
+        <div class="num">04</div><div class="name">Modal Window</div>
+        <div class="desc">Events &amp; keyboard</div>
+      </a>
+      <a class="project" href="05-color-generator/index.html">
+        <div class="num">05</div><div class="name">Color Generator</div>
+        <div class="desc">Arrays &amp; Clipboard API</div>
+      </a>
+      <a class="project" href="06-weather-app/index.html">
+        <div class="num">06</div><div class="name">Weather App</div>
+        <div class="desc">API &amp; async/await (needs key)</div>
+      </a>
+      <a class="project" href="07-quiz-app/index.html">
+        <div class="num">07</div><div class="name">Quiz App</div>
+        <div class="desc">SPA, API &amp; timer</div>
+      </a>
+    </div>
+
+    <footer>Built with vanilla HTML, CSS &amp; JavaScript. See each project's readme.md for details.</footer>
+  </div>
+</body>
+</html>
